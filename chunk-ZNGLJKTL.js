@@ -1,0 +1,1 @@
+var e={production:!0,appVersion:"3.6.0",apiUrl:"https://ciudad-reporta-api.onrender.com/api/v1",googleClientId:"393765067662-us1oe2eri5togg5cgv4m2fc8geh9i70f.apps.googleusercontent.com",facebookAppId:"",pushEnabled:!1,tileUrl:"https://tile.openstreetmap.org/{z}/{x}/{y}.png"};export{e as a};
